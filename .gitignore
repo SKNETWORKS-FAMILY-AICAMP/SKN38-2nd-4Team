@@ -1,0 +1,22 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 원본과 로컬 DB는 공유 정책 확정 후 필요하면 규칙을 조정
+/data/raw/*
+!/data/raw/README.md
+*.sqlite
+*.sqlite3
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
