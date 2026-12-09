@@ -24,8 +24,13 @@
 
 | | 팀원 1 | 팀원 2 | 팀원 3 | 팀원 4 | 팀원 5 |
 |---|---|---|---|---|---|
-| 프로필 | <img src="docs/images/member_01.png" width="110"> | <img src="docs/images/member_02.png" width="110"> | <img src="docs/images/member_03.png" width="110"> | <img src="docs/images/member_04.png" width="110"> | <img src="docs/images/member_05.png" width="110"> |
-| 이름 | 이름 | 이름 | 이름 | 이름 | 이름 |
+| 프로필 | <img src="<img width="1441" height="1092" alt="12월 둘리" src="https://github.com/user-attachments/assets/6aa49f13-a98a-43ff-b8b5-546b7db5b8c2" />
+" width="110"> | <img src="<img width="1199" height="1312" alt="12월 고길동" src="https://github.com/user-attachments/assets/b6759139-0a37-4ee1-908d-ee6bc682e0c2" />
+" width="110"> | <img src="<img width="1442" height="1091" alt="12월 또치" src="https://github.com/user-attachments/assets/5b3664af-b1b6-4e25-9b13-0ef9753ea632" />
+" width="110"> | <img src="<img width="1311" height="1200" alt="12월 마이콜" src="https://github.com/user-attachments/assets/49b3a121-18b8-4316-8ffb-78bce9f1c174" />
+" width="110"> | <img src="<img width="1441" height="1092" alt="12월 도우너" src="https://github.com/user-attachments/assets/c0a92e83-a1b2-4df0-8268-260a61dd9bc8" />
+" width="110"> |
+| 이름 | 박채영 | 김지웅 | 송건경 | 이용의 | 최웅 |
 | 역할 | 팀장 | 팀원 | 팀원 | 팀원 | 팀원 |
 | 담당 업무 | - | - | - | - | - |
 | GitHub | - | - | - | - | - |
