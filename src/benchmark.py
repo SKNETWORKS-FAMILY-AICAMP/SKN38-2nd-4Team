@@ -6,6 +6,10 @@ from threadpoolctl import threadpool_limits
 
 # 모델별 실제 복잡도 지표를 구분하도록 했음.
 def complexity(model, family):
+    if family == 'DecisionTree':
+        return 'tree_nodes', model.tree_.node_count
+    if family == 'XGBoost':
+        return 'tree_nodes', len(model.get_booster().trees_to_dataframe())
     if family == 'MLP':
         return 'parameters', sum(p.numel() for p in model.parameters() if p.requires_grad)
     if family == 'SVM':

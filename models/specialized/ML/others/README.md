@@ -9,7 +9,7 @@ Others 고객군으로 학습한 모델 및 필요한 전처리기를 저장한�
 |---|---|
 | `random_forest.pkl` | 특화 RF 후보 |
 | `lightgbm.pkl` | 특화 LightGBM 후보 |
-| `random_forest_small.pkl` | 경량 후보 |
+| `random_forest_small.pkl` | 비교용 후보 |
 | `preprocessor.joblib` | 그룹 전용 전처리기가 필요한 경우 |
 
 ## 수행할 작업

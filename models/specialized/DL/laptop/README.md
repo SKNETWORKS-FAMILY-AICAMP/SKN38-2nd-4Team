@@ -9,7 +9,7 @@ Laptop & Accessory 고객군으로 학습한 모델 및 필요한 전처리기�
 |---|---|
 | `mlp.pt` | 독립 학습 MLP |
 | `mlp_finetuned.pt` | 통합 모델을 추가 학습한 MLP |
-| `mlp_small.pt` | 경량 MLP |
+| `mlp_small.pt` | 비교용 MLP |
 | `mlp_config.json` | 모델 구조 설정 |
 | `preprocessor.joblib` | 그룹 전용 전처리기가 필요한 경우 |
 

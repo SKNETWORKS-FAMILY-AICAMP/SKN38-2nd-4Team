@@ -4,6 +4,7 @@ from time import perf_counter
 import joblib
 import numpy as np
 from sklearn.svm import SVC
+from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier, ExtraTreesClassifier
 from threadpoolctl import threadpool_limits
 
@@ -12,7 +13,13 @@ def predict(model, x):
 
 # 모델 종류에 따라 분류기를 생성하고 주어진 학습 데이터로만 학습하도록 했음.
 def train_model(family, params, x, y, path, seed=42):
-    if family == 'SVM':
+    if family == 'DecisionTree':
+        model = DecisionTreeClassifier(**params, random_state=seed)
+    elif family == 'XGBoost':
+        from xgboost import XGBClassifier
+        model = XGBClassifier(**params, random_state=seed, n_jobs=1,
+                              objective='binary:logistic', eval_metric='logloss')
+    elif family == 'SVM':
         model = SVC(**params, probability=True, random_state=seed)
     elif family == 'RandomForest':
         model = RandomForestClassifier(**params, random_state=seed, n_jobs=1)
