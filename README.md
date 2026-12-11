@@ -22,11 +22,10 @@
 
 ## 2. 팀원 소개
 
-| | 팀원 1 | 팀원 2 | 팀원 3 | 팀원 4 | 팀원 5 |
+| | 팀장 | 팀원 | 팀원 | 팀원 | 팀원 |
 |---|---|---|---|---|---|
 | 프로필 | <img src="docs/images/member_01.png" width="110" alt="둘리"> | <img src="docs/images/member_02.png" width="110" alt="고길동"> | <img src="docs/images/member_03.png" width="110" alt="또치"> | <img src="docs/images/member_04.png" width="110" alt="마이콜"> | <img src="docs/images/member_05.png" width="110" alt="도우너"> |
 | 이름 | 박채영 | 김지웅 | 송건경 | 이용의 | 최 웅 |
-| 역할 | 팀장 | 팀원 | 팀원 | 팀원 | 팀원 |
 | 담당 업무 | - | - | - | - | - |
 
 ## 3. 기술 스택
