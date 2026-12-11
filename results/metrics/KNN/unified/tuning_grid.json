@@ -1,0 +1,74 @@
+[
+  {
+    "n_neighbors": 3,
+    "weights": "uniform",
+    "p": 1,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 3,
+    "weights": "uniform",
+    "p": 2,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 3,
+    "weights": "distance",
+    "p": 1,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 3,
+    "weights": "distance",
+    "p": 2,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 5,
+    "weights": "uniform",
+    "p": 1,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 5,
+    "weights": "uniform",
+    "p": 2,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 5,
+    "weights": "distance",
+    "p": 1,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 5,
+    "weights": "distance",
+    "p": 2,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 1,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 11,
+    "weights": "uniform",
+    "p": 2,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 11,
+    "weights": "distance",
+    "p": 1,
+    "train_fraction": 1.0
+  },
+  {
+    "n_neighbors": 11,
+    "weights": "distance",
+    "p": 2,
+    "train_fraction": 1.0
+  }
+]

@@ -40,17 +40,29 @@ def format_results(policy_results, group_results, fit_results, preliminary_resul
     result = pd.concat([result, params], axis=1)
     result = result.rename(columns={'n': 'eval_n'})
     result['variant'] = result.variant.fillna('tuning')
-    leading = ['model', 'variant', 'config_id', *params.columns, 'specialized',
-               'method', 'record_type', 'split', 'group', 'threshold', 'train_n', 'eval_n',
-               *SCORES, *[metric + '_improved' for metric in SCORES],
-               'complexity_type', 'complexity', 'single_ms', 'checkpoint_bytes',
-               *COSTS, 'total_complexity', 'active_checkpoint_bytes', 'model_count',
-               'train_seconds', 'epochs', 'best_epoch', 'is_tuning_candidate', 'is_best_tuning']
-    leading = [column for column in leading if column in result]
-    result = result[leading + [column for column in result if column not in leading]]
-    return result.sort_values(
+    result = result.sort_values(
         ['record_type', 'split', 'group', 'variant', 'config_id', 'method'],
         kind='stable', ignore_index=True)
+    for target, source in (('complexity', 'active_complexity'),
+                           ('single_ms', 'active_single_ms'),
+                           ('checkpoint_bytes', 'total_checkpoint_bytes')):
+        result[target] = result[target].combine_first(result[source])
+
+    leading = ['variant', *params.columns, 'specialized', 'record_type', 'split',
+               'group', 'threshold', 'train_n', 'eval_n', *SCORES,
+               *[metric + '_improved' for metric in SCORES],
+               'tp', 'fp', 'fn', 'tn', 'complexity_type', 'complexity',
+               'single_ms', 'checkpoint_bytes', 'train_seconds', 'model_count',
+               'active_complexity_improved', 'active_single_ms_improved',
+               'total_checkpoint_bytes_improved', 'is_tuning_candidate', 'is_best_tuning']
+    if 'effective_n_neighbors' in result:
+        leading.extend(['fitted_train_n', 'effective_n_neighbors', 'actual_train_fraction'])
+    if result.model.eq('MLP').any():
+        leading.insert(leading.index('specialized') + 1, 'method')
+        leading.extend(['epochs', 'best_epoch',
+                        *[metric + '_improved_vs_extra' for metric in (*SCORES, *COSTS)]])
+    leading = [column for column in leading if column in result]
+    return result[leading]
 
 
 def preliminary_result(model, x_val, y_val, train_n, family, name, params):
