@@ -23,7 +23,7 @@
 ## 2. 팀원 소개
 
 | | 팀장 | 팀원 | 팀원 | 팀원 | 팀원 |
-|---|---|---|---|---|---|
+| :---: | :---: | :---: | :---: | :---: | :---: |
 | 프로필 | <img src="docs/images/member_01.png" width="110" alt="둘리"> | <img src="docs/images/member_02.png" width="110" alt="고길동"> |  <img src="docs/images/member_03.png" width="110" alt="또치"> | <img src="docs/images/member_04.png" width="110" alt="마이콜"> | <img src="docs/images/member_05.png" width="110" alt="도우너"> |
 | 이름 | 박채영 | 김지웅 | 송건경 | 이용의 | 최 웅 |
 | 담당 업무 | PM<br>백엔드<br>발표 | 자료<br>백엔드 | 전처리<br>프론트엔드 | 전처리<br>백엔드 | 정의<br>프론트엔드 |
