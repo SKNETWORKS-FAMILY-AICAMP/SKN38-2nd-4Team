@@ -1,0 +1,118 @@
+[
+  {
+    "variant": "reference",
+    "method": "global",
+    "hyperparameters": {
+      "max_depth": 10,
+      "min_samples_leaf": 1
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/90e87e28e3f6.joblib",
+    "routes": {},
+    "threshold": 0.7902606167583844
+  },
+  {
+    "variant": "reference",
+    "method": "group",
+    "hyperparameters": {
+      "max_depth": 10,
+      "min_samples_leaf": 1
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/90e87e28e3f6.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/DecisionTree_weighted/unified/00d20d0632/90e87e28e3f6.joblib",
+      "Grocery": "models/specialized/ML/DecisionTree_weighted/unified/3caeed4087/90e87e28e3f6.joblib",
+      "Laptop & Accessory": "models/specialized/ML/DecisionTree_weighted/unified/7d45254d9e/90e87e28e3f6.joblib",
+      "Mobile": "models/specialized/ML/DecisionTree_weighted/unified/cbaad3cf4a/90e87e28e3f6.joblib",
+      "Mobile Phone": "models/specialized/ML/DecisionTree_weighted/unified/b286c7f6e0/90e87e28e3f6.joblib",
+      "Others": "models/specialized/ML/DecisionTree_weighted/unified/ebdad9ba4c/90e87e28e3f6.joblib"
+    },
+    "threshold": 0.35584958217270196
+  },
+  {
+    "variant": "variant_1",
+    "method": "global",
+    "hyperparameters": {
+      "max_depth": 5,
+      "min_samples_leaf": 1
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/c261c983d290.joblib",
+    "routes": {},
+    "threshold": 0.7371160853722023
+  },
+  {
+    "variant": "variant_1",
+    "method": "group",
+    "hyperparameters": {
+      "max_depth": 5,
+      "min_samples_leaf": 1
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/c261c983d290.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/DecisionTree_weighted/unified/00d20d0632/c261c983d290.joblib",
+      "Grocery": "models/specialized/ML/DecisionTree_weighted/unified/3caeed4087/c261c983d290.joblib",
+      "Laptop & Accessory": "models/specialized/ML/DecisionTree_weighted/unified/7d45254d9e/c261c983d290.joblib",
+      "Mobile": "models/specialized/ML/DecisionTree_weighted/unified/cbaad3cf4a/c261c983d290.joblib",
+      "Mobile Phone": "models/specialized/ML/DecisionTree_weighted/unified/b286c7f6e0/c261c983d290.joblib",
+      "Others": "models/specialized/ML/DecisionTree_weighted/unified/ebdad9ba4c/c261c983d290.joblib"
+    },
+    "threshold": 0.8751816483288354
+  },
+  {
+    "variant": "variant_2",
+    "method": "global",
+    "hyperparameters": {
+      "max_depth": 10,
+      "min_samples_leaf": 2
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/5e812939f1ce.joblib",
+    "routes": {},
+    "threshold": 0.8146703977246662
+  },
+  {
+    "variant": "variant_2",
+    "method": "group",
+    "hyperparameters": {
+      "max_depth": 10,
+      "min_samples_leaf": 2
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/5e812939f1ce.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/DecisionTree_weighted/unified/00d20d0632/5e812939f1ce.joblib",
+      "Grocery": "models/specialized/ML/DecisionTree_weighted/unified/3caeed4087/5e812939f1ce.joblib",
+      "Laptop & Accessory": "models/specialized/ML/DecisionTree_weighted/unified/7d45254d9e/5e812939f1ce.joblib",
+      "Mobile": "models/specialized/ML/DecisionTree_weighted/unified/cbaad3cf4a/5e812939f1ce.joblib",
+      "Mobile Phone": "models/specialized/ML/DecisionTree_weighted/unified/b286c7f6e0/5e812939f1ce.joblib",
+      "Others": "models/specialized/ML/DecisionTree_weighted/unified/ebdad9ba4c/5e812939f1ce.joblib"
+    },
+    "threshold": 0.5800227014755959
+  },
+  {
+    "variant": "variant_3",
+    "method": "global",
+    "hyperparameters": {
+      "max_depth": 5,
+      "min_samples_leaf": 2
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/b5394c7368b3.joblib",
+    "routes": {},
+    "threshold": 0.7371160853722023
+  },
+  {
+    "variant": "variant_3",
+    "method": "group",
+    "hyperparameters": {
+      "max_depth": 5,
+      "min_samples_leaf": 2
+    },
+    "fallback": "models/baseline/ML/DecisionTree_weighted/unified/b5394c7368b3.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/DecisionTree_weighted/unified/00d20d0632/b5394c7368b3.joblib",
+      "Grocery": "models/specialized/ML/DecisionTree_weighted/unified/3caeed4087/b5394c7368b3.joblib",
+      "Laptop & Accessory": "models/specialized/ML/DecisionTree_weighted/unified/7d45254d9e/b5394c7368b3.joblib",
+      "Mobile": "models/specialized/ML/DecisionTree_weighted/unified/cbaad3cf4a/b5394c7368b3.joblib",
+      "Mobile Phone": "models/specialized/ML/DecisionTree_weighted/unified/b286c7f6e0/b5394c7368b3.joblib",
+      "Others": "models/specialized/ML/DecisionTree_weighted/unified/ebdad9ba4c/b5394c7368b3.joblib"
+    },
+    "threshold": 0.839161514683153
+  }
+]

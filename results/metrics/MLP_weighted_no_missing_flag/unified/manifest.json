@@ -1,0 +1,228 @@
+{
+  "weighted_loss": true,
+  "pos_weights": {
+    "ALL": 5.023762226104736,
+    "Fashion": 4.719511985778809,
+    "Grocery": 28.14285659790039,
+    "Laptop & Accessory": 9.950980186462402,
+    "Mobile": 2.508474588394165,
+    "Mobile Phone": 2.762162208557129,
+    "Others": 11.909090995788574
+  },
+  "comparison_reference": "unweighted MLP run",
+  "features": [
+    "Tenure",
+    "CityTier",
+    "WarehouseToHome",
+    "HourSpendOnApp",
+    "NumberOfDeviceRegistered",
+    "SatisfactionScore",
+    "NumberOfAddress",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount",
+    "DaySinceLastOrder",
+    "CashbackAmount",
+    "Complain",
+    "PreferredLoginDevice_Computer",
+    "PreferredLoginDevice_Mobile Phone",
+    "PreferredLoginDevice_Phone",
+    "PreferredPaymentMode_CC",
+    "PreferredPaymentMode_COD",
+    "PreferredPaymentMode_Cash on Delivery",
+    "PreferredPaymentMode_Credit Card",
+    "PreferredPaymentMode_Debit Card",
+    "PreferredPaymentMode_E wallet",
+    "PreferredPaymentMode_UPI",
+    "Gender_Female",
+    "Gender_Male",
+    "PreferedOrderCat_Fashion",
+    "PreferedOrderCat_Grocery",
+    "PreferedOrderCat_Laptop & Accessory",
+    "PreferedOrderCat_Mobile",
+    "PreferedOrderCat_Mobile Phone",
+    "PreferedOrderCat_Others",
+    "MaritalStatus_Divorced",
+    "MaritalStatus_Married",
+    "MaritalStatus_Single"
+  ],
+  "merge_mobile": false,
+  "seed": 42,
+  "device": "cpu",
+  "training_device": "cuda",
+  "selection": "validation F1 then AP",
+  "experiment": "MLP_weighted_no_missing_flag",
+  "extra_epochs": 10,
+  "files": {
+    "train": "e776bd46cc5278364a3ee0114e5f2eca2b127d47b96d0f3fab77a95104e178f8",
+    "val": "31ea5ac95a94cace41a75e9d9de0042a45453eb7a0733cc0d3659031330d2488",
+    "test": "9e2da08934c11e2fe5acdb7c7f8c61839e14a943c8815cf3b3c48f04b4663e7b"
+  },
+  "comparison_candidates": [
+    {
+      "variant": "reference",
+      "hyperparameters": {
+        "hidden_dims": [
+          128,
+          128
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "4",
+      "hyperparameters": {
+        "hidden_dims": [
+          4
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "8",
+      "hyperparameters": {
+        "hidden_dims": [
+          8
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "8_4",
+      "hyperparameters": {
+        "hidden_dims": [
+          8,
+          4
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "16",
+      "hyperparameters": {
+        "hidden_dims": [
+          16
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "16_8",
+      "hyperparameters": {
+        "hidden_dims": [
+          16,
+          8
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "24_8",
+      "hyperparameters": {
+        "hidden_dims": [
+          24,
+          8
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "24_12",
+      "hyperparameters": {
+        "hidden_dims": [
+          24,
+          12
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "24_16",
+      "hyperparameters": {
+        "hidden_dims": [
+          24,
+          16
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "32_16",
+      "hyperparameters": {
+        "hidden_dims": [
+          32,
+          16
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "32_32",
+      "hyperparameters": {
+        "hidden_dims": [
+          32,
+          32
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "64",
+      "hyperparameters": {
+        "hidden_dims": [
+          64
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "48_32",
+      "hyperparameters": {
+        "hidden_dims": [
+          48,
+          32
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "64_32",
+      "hyperparameters": {
+        "hidden_dims": [
+          64,
+          32
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "64_64",
+      "hyperparameters": {
+        "hidden_dims": [
+          64,
+          64
+        ],
+        "lr": 0.01
+      }
+    },
+    {
+      "variant": "64_64_64",
+      "hyperparameters": {
+        "hidden_dims": [
+          64,
+          64,
+          64
+        ],
+        "lr": 0.01
+      }
+    }
+  ],
+  "weighted_tuning_winner": {
+    "hidden_dims": [
+      128,
+      128,
+      128
+    ],
+    "lr": 0.001
+  }
+}

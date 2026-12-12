@@ -1,0 +1,777 @@
+[
+  {
+    "variant": "reference",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        128,
+        128
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/a17850e23c5a.pt",
+    "routes": {},
+    "threshold": 0.5250773429870605
+  },
+  {
+    "variant": "reference",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        128,
+        128
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/a17850e23c5a.pt",
+    "routes": {},
+    "threshold": 0.2568342387676239
+  },
+  {
+    "variant": "reference",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        128,
+        128
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/a17850e23c5a.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/a17850e23c5a.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/a17850e23c5a.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/a17850e23c5a.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/a17850e23c5a.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/a17850e23c5a.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/a17850e23c5a.pt"
+    },
+    "threshold": 0.5733376145362854
+  },
+  {
+    "variant": "4",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        4
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/ce183a7eec94.pt",
+    "routes": {},
+    "threshold": 0.8165745139122009
+  },
+  {
+    "variant": "4",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        4
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/ce183a7eec94.pt",
+    "routes": {},
+    "threshold": 0.7392532229423523
+  },
+  {
+    "variant": "4",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        4
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/ce183a7eec94.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/ce183a7eec94.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/ce183a7eec94.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/ce183a7eec94.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/ce183a7eec94.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/ce183a7eec94.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/ce183a7eec94.pt"
+    },
+    "threshold": 0.7247506380081177
+  },
+  {
+    "variant": "8",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/3b8f32ee5d43.pt",
+    "routes": {},
+    "threshold": 0.8026575446128845
+  },
+  {
+    "variant": "8",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/3b8f32ee5d43.pt",
+    "routes": {},
+    "threshold": 0.5879507660865784
+  },
+  {
+    "variant": "8",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/3b8f32ee5d43.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/3b8f32ee5d43.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/3b8f32ee5d43.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/3b8f32ee5d43.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/3b8f32ee5d43.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/3b8f32ee5d43.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/3b8f32ee5d43.pt"
+    },
+    "threshold": 0.4787754714488983
+  },
+  {
+    "variant": "8_4",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        8,
+        4
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/fa428aabc6da.pt",
+    "routes": {},
+    "threshold": 0.6252158880233765
+  },
+  {
+    "variant": "8_4",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        8,
+        4
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/fa428aabc6da.pt",
+    "routes": {},
+    "threshold": 0.4870831370353699
+  },
+  {
+    "variant": "8_4",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        8,
+        4
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/fa428aabc6da.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/fa428aabc6da.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/fa428aabc6da.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/fa428aabc6da.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/fa428aabc6da.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/fa428aabc6da.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/fa428aabc6da.pt"
+    },
+    "threshold": 0.5940132141113281
+  },
+  {
+    "variant": "16",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/60086b307c31.pt",
+    "routes": {},
+    "threshold": 0.6621907949447632
+  },
+  {
+    "variant": "16",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/60086b307c31.pt",
+    "routes": {},
+    "threshold": 0.6691041588783264
+  },
+  {
+    "variant": "16",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/60086b307c31.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/60086b307c31.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/60086b307c31.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/60086b307c31.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/60086b307c31.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/60086b307c31.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/60086b307c31.pt"
+    },
+    "threshold": 0.5754397511482239
+  },
+  {
+    "variant": "16_8",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        16,
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/a4d80b77e99f.pt",
+    "routes": {},
+    "threshold": 0.5506318211555481
+  },
+  {
+    "variant": "16_8",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        16,
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/a4d80b77e99f.pt",
+    "routes": {},
+    "threshold": 0.7960402965545654
+  },
+  {
+    "variant": "16_8",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        16,
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/a4d80b77e99f.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/a4d80b77e99f.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/a4d80b77e99f.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/a4d80b77e99f.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/a4d80b77e99f.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/a4d80b77e99f.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/a4d80b77e99f.pt"
+    },
+    "threshold": 0.659803032875061
+  },
+  {
+    "variant": "24_8",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/cbe56a345ef5.pt",
+    "routes": {},
+    "threshold": 0.7095257639884949
+  },
+  {
+    "variant": "24_8",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/cbe56a345ef5.pt",
+    "routes": {},
+    "threshold": 0.686140239238739
+  },
+  {
+    "variant": "24_8",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        8
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/cbe56a345ef5.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/cbe56a345ef5.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/cbe56a345ef5.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/cbe56a345ef5.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/cbe56a345ef5.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/cbe56a345ef5.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/cbe56a345ef5.pt"
+    },
+    "threshold": 0.8786647319793701
+  },
+  {
+    "variant": "24_12",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        12
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/90e42bd997be.pt",
+    "routes": {},
+    "threshold": 0.7981321811676025
+  },
+  {
+    "variant": "24_12",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        12
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/90e42bd997be.pt",
+    "routes": {},
+    "threshold": 0.7048811912536621
+  },
+  {
+    "variant": "24_12",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        12
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/90e42bd997be.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/90e42bd997be.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/90e42bd997be.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/90e42bd997be.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/90e42bd997be.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/90e42bd997be.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/90e42bd997be.pt"
+    },
+    "threshold": 0.8541649580001831
+  },
+  {
+    "variant": "24_16",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/21ee192010b6.pt",
+    "routes": {},
+    "threshold": 0.7255107164382935
+  },
+  {
+    "variant": "24_16",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/21ee192010b6.pt",
+    "routes": {},
+    "threshold": 0.5327295064926147
+  },
+  {
+    "variant": "24_16",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        24,
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/21ee192010b6.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/21ee192010b6.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/21ee192010b6.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/21ee192010b6.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/21ee192010b6.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/21ee192010b6.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/21ee192010b6.pt"
+    },
+    "threshold": 0.65834641456604
+  },
+  {
+    "variant": "32_16",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        32,
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/d1c054e68450.pt",
+    "routes": {},
+    "threshold": 0.5108698606491089
+  },
+  {
+    "variant": "32_16",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        32,
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/d1c054e68450.pt",
+    "routes": {},
+    "threshold": 0.3802732825279236
+  },
+  {
+    "variant": "32_16",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        32,
+        16
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/d1c054e68450.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/d1c054e68450.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/d1c054e68450.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/d1c054e68450.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/d1c054e68450.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/d1c054e68450.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/d1c054e68450.pt"
+    },
+    "threshold": 0.8271193504333496
+  },
+  {
+    "variant": "32_32",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        32,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/44dc807c4f54.pt",
+    "routes": {},
+    "threshold": 0.7409349679946899
+  },
+  {
+    "variant": "32_32",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        32,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/44dc807c4f54.pt",
+    "routes": {},
+    "threshold": 0.7206059098243713
+  },
+  {
+    "variant": "32_32",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        32,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/44dc807c4f54.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/44dc807c4f54.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/44dc807c4f54.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/44dc807c4f54.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/44dc807c4f54.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/44dc807c4f54.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/44dc807c4f54.pt"
+    },
+    "threshold": 0.8225509524345398
+  },
+  {
+    "variant": "64",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/066362970cfa.pt",
+    "routes": {},
+    "threshold": 0.564021110534668
+  },
+  {
+    "variant": "64",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/066362970cfa.pt",
+    "routes": {},
+    "threshold": 0.5558571815490723
+  },
+  {
+    "variant": "64",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/066362970cfa.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/066362970cfa.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/066362970cfa.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/066362970cfa.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/066362970cfa.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/066362970cfa.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/066362970cfa.pt"
+    },
+    "threshold": 0.747490406036377
+  },
+  {
+    "variant": "48_32",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        48,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/acf54a844ac8.pt",
+    "routes": {},
+    "threshold": 0.7703774571418762
+  },
+  {
+    "variant": "48_32",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        48,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/acf54a844ac8.pt",
+    "routes": {},
+    "threshold": 0.8142281770706177
+  },
+  {
+    "variant": "48_32",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        48,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/acf54a844ac8.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/acf54a844ac8.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/acf54a844ac8.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/acf54a844ac8.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/acf54a844ac8.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/acf54a844ac8.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/acf54a844ac8.pt"
+    },
+    "threshold": 0.6621965765953064
+  },
+  {
+    "variant": "64_32",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/7692e48ba62c.pt",
+    "routes": {},
+    "threshold": 0.8120341300964355
+  },
+  {
+    "variant": "64_32",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/7692e48ba62c.pt",
+    "routes": {},
+    "threshold": 0.5564664602279663
+  },
+  {
+    "variant": "64_32",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/7692e48ba62c.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/7692e48ba62c.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/7692e48ba62c.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/7692e48ba62c.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/7692e48ba62c.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/7692e48ba62c.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/7692e48ba62c.pt"
+    },
+    "threshold": 0.5120050311088562
+  },
+  {
+    "variant": "64_64",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/f7995188d42b.pt",
+    "routes": {},
+    "threshold": 0.7742069363594055
+  },
+  {
+    "variant": "64_64",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/f7995188d42b.pt",
+    "routes": {},
+    "threshold": 0.6871682405471802
+  },
+  {
+    "variant": "64_64",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/f7995188d42b.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/f7995188d42b.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/f7995188d42b.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/f7995188d42b.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/f7995188d42b.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/f7995188d42b.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/f7995188d42b.pt"
+    },
+    "threshold": 0.7459943294525146
+  },
+  {
+    "variant": "64_64_64",
+    "method": "global",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        64,
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/86bab6156ee6.pt",
+    "routes": {},
+    "threshold": 0.6191506385803223
+  },
+  {
+    "variant": "64_64_64",
+    "method": "global_extra",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        64,
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global_extra/86bab6156ee6.pt",
+    "routes": {},
+    "threshold": 0.41778433322906494
+  },
+  {
+    "variant": "64_64_64",
+    "method": "group",
+    "hyperparameters": {
+      "hidden_dims": [
+        64,
+        64,
+        64
+      ],
+      "lr": 0.01
+    },
+    "fallback": "models/baseline/DL/MLP_weighted/unified/global/86bab6156ee6.pt",
+    "routes": {
+      "Fashion": "models/specialized/DL/MLP_weighted/unified/group_finetune/00d20d0632/86bab6156ee6.pt",
+      "Grocery": "models/specialized/DL/MLP_weighted/unified/group_finetune/3caeed4087/86bab6156ee6.pt",
+      "Laptop & Accessory": "models/specialized/DL/MLP_weighted/unified/group_finetune/7d45254d9e/86bab6156ee6.pt",
+      "Mobile": "models/specialized/DL/MLP_weighted/unified/group_finetune/cbaad3cf4a/86bab6156ee6.pt",
+      "Mobile Phone": "models/specialized/DL/MLP_weighted/unified/group_finetune/b286c7f6e0/86bab6156ee6.pt",
+      "Others": "models/specialized/DL/MLP_weighted/unified/group_finetune/ebdad9ba4c/86bab6156ee6.pt"
+    },
+    "threshold": 0.6749605536460876
+  }
+]
