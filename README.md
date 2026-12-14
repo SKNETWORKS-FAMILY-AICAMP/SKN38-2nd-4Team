@@ -133,7 +133,7 @@
 
 ### EDA
 ## EDA 전체 그래프
-<img src="docs/images/eda_ toal.png" width="760" alt="EDA 그래프 삽입란">
+<img src="docs/images/eda_ toal.png" width="760" alt="EDA 그래프 삽입란"><br>
 
 
 
