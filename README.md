@@ -1,4 +1,4 @@
-# 이커머스 고객 이탈 예측 및 고객군별 모델 최적화
+# 이커머스 고객 이탈 예측 및 고객군별 모델 최적화 사이트
 
 > E-Commerce Customer Churn Prediction & Segment-specific Model Optimization
 
