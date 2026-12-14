@@ -133,10 +133,7 @@
 
 ### EDA
 ## EDA 전체 그래프
-<img src="docs/images/eda_ toal.png" width="760" alt="EDA 그래프 삽입란"><br>
-
-
-
+<img src="docs/images/eda_ toal.png" width="760" alt="EDA 그래프 삽입란"><br><br>
 
 ## 1) 이탈 고객과 유지 고객의 특징:
 정제 후 고객 5,072명 중 841명이 이탈해 이탈률은 16.58%, 비이탈 고객은 4,231명으로 이탈 고객의 5.03배였음.
