@@ -1,0 +1,167 @@
+[
+  {
+    "variant": "reference",
+    "method": "global",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 1.0,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/c7e164d9f559.joblib",
+    "routes": {},
+    "threshold": 0.34537845670055367
+  },
+  {
+    "variant": "reference",
+    "method": "group",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 1.0,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/c7e164d9f559.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/KNN_no_missing_flag/unified/00d20d0632/c7e164d9f559.joblib",
+      "Grocery": "models/specialized/ML/KNN_no_missing_flag/unified/3caeed4087/c7e164d9f559.joblib",
+      "Laptop & Accessory": "models/specialized/ML/KNN_no_missing_flag/unified/7d45254d9e/c7e164d9f559.joblib",
+      "Mobile": "models/specialized/ML/KNN_no_missing_flag/unified/cbaad3cf4a/c7e164d9f559.joblib",
+      "Mobile Phone": "models/specialized/ML/KNN_no_missing_flag/unified/b286c7f6e0/c7e164d9f559.joblib",
+      "Others": "models/specialized/ML/KNN_no_missing_flag/unified/ebdad9ba4c/c7e164d9f559.joblib"
+    },
+    "threshold": 0.38435354240057845
+  },
+  {
+    "variant": "variant_1",
+    "method": "global",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.75,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/da6b02d8de4e.joblib",
+    "routes": {},
+    "threshold": 0.3351843935401156
+  },
+  {
+    "variant": "variant_1",
+    "method": "group",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.75,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/da6b02d8de4e.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/KNN_no_missing_flag/unified/00d20d0632/da6b02d8de4e.joblib",
+      "Grocery": "models/specialized/ML/KNN_no_missing_flag/unified/3caeed4087/da6b02d8de4e.joblib",
+      "Laptop & Accessory": "models/specialized/ML/KNN_no_missing_flag/unified/7d45254d9e/da6b02d8de4e.joblib",
+      "Mobile": "models/specialized/ML/KNN_no_missing_flag/unified/cbaad3cf4a/da6b02d8de4e.joblib",
+      "Mobile Phone": "models/specialized/ML/KNN_no_missing_flag/unified/b286c7f6e0/da6b02d8de4e.joblib",
+      "Others": "models/specialized/ML/KNN_no_missing_flag/unified/ebdad9ba4c/da6b02d8de4e.joblib"
+    },
+    "threshold": 0.38435354240057845
+  },
+  {
+    "variant": "variant_2",
+    "method": "global",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.5,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/31a1b722562a.joblib",
+    "routes": {},
+    "threshold": 0.3391694594108396
+  },
+  {
+    "variant": "variant_2",
+    "method": "group",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.5,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/31a1b722562a.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/KNN_no_missing_flag/unified/00d20d0632/31a1b722562a.joblib",
+      "Grocery": "models/specialized/ML/KNN_no_missing_flag/unified/3caeed4087/31a1b722562a.joblib",
+      "Laptop & Accessory": "models/specialized/ML/KNN_no_missing_flag/unified/7d45254d9e/31a1b722562a.joblib",
+      "Mobile": "models/specialized/ML/KNN_no_missing_flag/unified/cbaad3cf4a/31a1b722562a.joblib",
+      "Mobile Phone": "models/specialized/ML/KNN_no_missing_flag/unified/b286c7f6e0/31a1b722562a.joblib",
+      "Others": "models/specialized/ML/KNN_no_missing_flag/unified/ebdad9ba4c/31a1b722562a.joblib"
+    },
+    "threshold": 0.3603809590881244
+  },
+  {
+    "variant": "variant_3",
+    "method": "global",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.25,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/893204df4586.joblib",
+    "routes": {},
+    "threshold": 0.3346828504823436
+  },
+  {
+    "variant": "variant_3",
+    "method": "group",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.25,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/893204df4586.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/KNN_no_missing_flag/unified/00d20d0632/893204df4586.joblib",
+      "Grocery": "models/specialized/ML/KNN_no_missing_flag/unified/3caeed4087/893204df4586.joblib",
+      "Laptop & Accessory": "models/specialized/ML/KNN_no_missing_flag/unified/7d45254d9e/893204df4586.joblib",
+      "Mobile": "models/specialized/ML/KNN_no_missing_flag/unified/cbaad3cf4a/893204df4586.joblib",
+      "Mobile Phone": "models/specialized/ML/KNN_no_missing_flag/unified/b286c7f6e0/893204df4586.joblib",
+      "Others": "models/specialized/ML/KNN_no_missing_flag/unified/ebdad9ba4c/893204df4586.joblib"
+    },
+    "threshold": 0.325243168699581
+  },
+  {
+    "variant": "variant_4",
+    "method": "global",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.125,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/d26877833472.joblib",
+    "routes": {},
+    "threshold": 0.315907258878601
+  },
+  {
+    "variant": "variant_4",
+    "method": "group",
+    "hyperparameters": {
+      "n_neighbors": 3,
+      "p": 1,
+      "train_fraction": 0.125,
+      "weights": "distance"
+    },
+    "fallback": "models/baseline/ML/KNN_no_missing_flag/unified/d26877833472.joblib",
+    "routes": {
+      "Fashion": "models/specialized/ML/KNN_no_missing_flag/unified/00d20d0632/d26877833472.joblib",
+      "Grocery": "models/specialized/ML/KNN_no_missing_flag/unified/3caeed4087/d26877833472.joblib",
+      "Laptop & Accessory": "models/specialized/ML/KNN_no_missing_flag/unified/7d45254d9e/d26877833472.joblib",
+      "Mobile": "models/specialized/ML/KNN_no_missing_flag/unified/cbaad3cf4a/d26877833472.joblib",
+      "Mobile Phone": "models/specialized/ML/KNN_no_missing_flag/unified/b286c7f6e0/d26877833472.joblib",
+      "Others": "models/specialized/ML/KNN_no_missing_flag/unified/ebdad9ba4c/d26877833472.joblib"
+    },
+    "threshold": 0.2986438445275078
+  }
+]
