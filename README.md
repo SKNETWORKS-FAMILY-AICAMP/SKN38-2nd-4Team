@@ -214,6 +214,7 @@
 | Fine-tuning MLP | 통합 MLP와 같은 구조·학습률, 추가 epoch 10 | 학습된 통합 모델을 고객군별로 추가 학습 |
 
 > 설정값 순서: DT 깊이/잎 최소 표본 수, RF·ET·XGB 트리 수/깊이, LGBM 트리 수/깊이/잎 수, KNN 이웃 수/거리 지수, SVM C/감마
+> > ML은 통합 모델과 같은 설정으로 선호 상품군별로 다시 학습했고, MLP는 학습된 통합 모델을 상품군별로 10 epoch 추가 학습하여 특화했음.
 
 > 통합 MLP 추가 학습은 Fine-tuning의 효과가 단순히 학습을 더 한 효과인지 구분하기 위한 비교 조건
 
@@ -227,6 +228,9 @@
 | Laptop & Accessory | Tenure (0.562) | NumberOfAddress (0.174) | Complain (0.126) | Tenure 중요도가 가장 높고, NumberOfAddress가 2위 |
 | Grocery | Tenure (0.497) | Complain (0.474) | NumberOfAddress (0.078) | Complain 비중이 큼. 다만 테스트 이탈자가 3명이라 해석에 주의 |
 | Others | Tenure (0.307) | Complain (0.087) | CashbackAmount (0.000) | NumberOfAddress가 −0.067. 값을 섞은 뒤 AP가 오히려 오름 |
+
+> > 모든 고객군에서 Tenure가 1위였으나 중요도는 Mobile 0.245부터 Laptop & Accessory 0.562까지 차이가 났고, Grocery는 Complain(0.474)도 높았으나 테스트 이탈자가 3명이라 해석에 주의가 필요함.
+
 
 ### 고객군별 특화 모델 학습
 
