@@ -167,8 +167,6 @@
 
 ### 주요 이탈 관련 변수
 
-<img src="docs/images/global_importance.png" width="760" alt="전체 변수 중요도 삽입란">
-
 > 가중 XGBoost 통합 모델의 순열 중요도. 테스트 고객의 변수 값을 무작위로 섞었을 때 AP가 감소한 양의 5회 평균. 원-핫 열과 결측 표시 열은 원래 변수 단위로 묶어 계산함.
 
 | 순위 | 변수 | 중요도 | 해석 |
@@ -193,8 +191,6 @@
 | XGBoost | 82.35 | 91.67 | 86.76 | 97.78 | 92.64 |
 | LightGBM | 86.36 | 90.48 | **88.37** | **98.49** | **94.27** |
 | MLP | **89.40** | 80.36 | 84.64 | 97.32 | 91.71 |
-
-<img src="docs/images/model_comparison.png" width="760" alt="통합 모델 성능 그래프 삽입란">
 
 - XGBoost는 이탈자 168명 중 154명을 탐지해 Recall이 가장 높음 (오탐 33명)
 - LightGBM은 152명을 탐지했고 오탐은 24명으로, F1·ROC-AUC·PR-AUC 모두 1위
@@ -227,8 +223,6 @@
 - Mobile Phone과 Mobile의 이탈 고객은 488명으로, 전체 이탈 고객의 58.03%임
 
 ### 고객군별 이탈 관련 변수 비교
-
-<img src="docs/images/group_importance.png" width="760" alt="고객군별 변수 중요도 삽입란">
 
 > 가중 XGBoost 통합 모델의 순열 중요도(AP 감소량). 전체 중요도 상위 4개 변수(Tenure, Complain, NumberOfAddress, CashbackAmount) 안에서만 순위를 매김.
 
@@ -265,8 +259,6 @@
 | MLP 기준 모델 (128–128) | 통합 | 84.64 | 91.71 | 22,017 | | |
 | MLP 특화 모델 (128–128) | 특화 | 85.98 | | | | |
 | MLP 경량 모델 (48–32) | 특화 | 86.88 | | 3,617 | | |
-
-<img src="docs/images/performance_vs_cost.png" width="760" alt="성능 및 비용 비교 그래프 삽입란">
 
 ### 고객군별 실제 이탈자 탐지 결과
 
