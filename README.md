@@ -1,6 +1,6 @@
-# 이커머스 고객 이탈 예측 및 고객군별 모델 최적화 사이트
+# 이커머스 고객 이탈 예측 및 고객군별 모델 최적화
 
-> E-Commerce Customer Churn Prediction & Segment-specific Model Optimization
+> E-Commerce Customer Churn Prediction & Segment-specific Model Optimization 사이트
 
 [![둘리 인사이트 대시보드 열기 (Streamlit)](docs/images/dooly-insight.png)](https://dooly-insight-dashboard.streamlit.app/)
 
