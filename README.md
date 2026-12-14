@@ -416,9 +416,9 @@ CustomerID만 다른 정확 중복 556쌍을 분할 전에 제거해 같은 기�
 
 | 전체 현황 | 고객군별 분석 |
 |---|---|
-| <img src="docs/images/home.png" width="430"> | <img src="docs/images/segment_analysis.png" width="430"> |
+| <img src="docs/images/home(1).png" width="430"> | <img src="docs/images/customer-segmentation-analysis(2).png" width="430"> |
 | 모델 성능 비교 | 고객 이탈 예측 |
-| <img src="docs/images/model_dashboard.png" width="430"> | <img src="docs/images/prediction.png" width="430"> |
+| <img src="docs/images/model-performance-comparison(3).png" width="430"> | <img src="docs/images/customer-churn-prediction(4).png" width="430"> |
 
 ## 13. 실행 방법
 
