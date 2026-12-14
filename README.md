@@ -2,7 +2,7 @@
 
 > E-Commerce Customer Churn Prediction & Segment-specific Model Optimization
 
-**[둘리 인사이트 대시보드 열기 (Streamlit)](https://dooly-insight-dashboard.streamlit.app/)**
+[![둘리 인사이트 대시보드 열기 (Streamlit)](docs/images/dooly-insight.png)](https://dooly-insight-dashboard.streamlit.app/)
 
 ## 1. 프로젝트 소개
 
